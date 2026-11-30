@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## 5.3.4 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 5.3.3 — 2026-11-19
 
 - Structura HTML reparată: închiderile div-urilor «usage notes» (.info-grid, .col-info) și ale grilei principale erau mutate după ultimul panou, iar bara de acțiuni se deschidea înaintea a ~60 de panouri (bit crusher, bancă binaurală, wavetable ș.a.). Pe desktop acele panouri erau ascunse (bara de acțiuni e vizibilă doar sub 900 px), iar pe mobil erau înghesuite în bara fixă și lărgeau pagina la ~920 px. Acum toate panourile sunt în grila principală și sunt distribuite în secțiunile prevăzute; fără derulare orizontală la 320–1280 px (constatat de bateria adversarială din 19 noiembrie 2026)
