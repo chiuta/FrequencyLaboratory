@@ -60,7 +60,7 @@ Scarica `index.html` e aprilo nel browser; non richiede internet. Il MIDI funzio
 
 ## Licenza
 
-MIT — vedi il file LICENSE
+Apache-2.0 — vedi il file LICENSE
 
 ## Audit
 

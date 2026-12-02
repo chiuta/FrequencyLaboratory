@@ -60,7 +60,7 @@ Download `index.html` and open it in a browser; it requires no internet. MIDI wo
 
 ## License
 
-MIT — see the LICENSE file
+Apache-2.0 — see the LICENSE file
 
 ## Audit
 

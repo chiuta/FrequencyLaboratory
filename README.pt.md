@@ -60,7 +60,7 @@ Transfira `index.html` e abra-o no navegador; não requer internet. O MIDI só f
 
 ## Licença
 
-MIT — ver o ficheiro LICENSE
+Apache-2.0 — ver o ficheiro LICENSE
 
 ## Auditoria
 

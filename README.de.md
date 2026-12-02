@@ -60,7 +60,7 @@ Lade `index.html` herunter und öffne sie im Browser; sie benötigt kein Interne
 
 ## Lizenz
 
-MIT — siehe Datei LICENSE
+Apache-2.0 — siehe Datei LICENSE
 
 ## Audit
 

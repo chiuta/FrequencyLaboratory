@@ -61,7 +61,7 @@ Descarcă `index.html` și deschide-l în browser; nu necesită internet. MIDI f
 
 ## Licență
 
-MIT — vezi fișierul LICENSE
+Apache-2.0 — vezi fișierul LICENSE
 
 ## Audit
 
