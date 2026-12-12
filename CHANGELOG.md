@@ -2,6 +2,11 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## 5.3.5 — 2026-12-13
+
+- `fff-info`: suma SHA-256 din descriptorul de transparență recalculată (rămăsese în urmă după relicențiere)
+- SEO: `<title>` și descrierea mutate la începutul `<head>`; descrierea (până acum o listă de modificări interne, 263 de caractere) descrie acum aplicația; adăugate `canonical`, Open Graph/Twitter cu imagine, JSON-LD `WebApplication`, `meta referrer`, `robots.txt` și `sitemap.xml`
+
 ## 5.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
