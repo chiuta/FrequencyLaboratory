@@ -28,8 +28,8 @@
     "frequencylaboratory.theme",
     "frequencylaboratory.wn_seen"
   ],
-  "sizeBytes": 2883023,
-  "sha256": "c14c08823ebc92958b9cd115884632c229a9bca6e349b5c965f3126c7b624f1a",
+  "sizeBytes": 2882999,
+  "sha256": "bae4cae918cc09a4352fd0e4e67e4415a6dee1ad8fe342b0d47005dffbbccc56",
   "csp": {
     "present": true,
     "directives": {
