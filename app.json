@@ -28,8 +28,8 @@
     "frequencylaboratory.theme",
     "frequencylaboratory.wn_seen"
   ],
-  "sizeBytes": 2883040,
-  "sha256": "0f9a1b47c66375db32a8ea43cba93d95f28758f019b2bc56773411e2f3b0b57c",
+  "sizeBytes": 2884749,
+  "sha256": "374a65a40142bb1be8b6e4c5e1f8d3026b96722fb102ab574df18546a9ac4e24",
   "csp": {
     "present": true,
     "directives": {
@@ -42,7 +42,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' blob: sha256×16",
+      "script-src": "'self' blob: sha256×17",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
@@ -85,7 +85,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

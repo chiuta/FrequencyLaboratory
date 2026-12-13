@@ -2,6 +2,9 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## Nepublicat
+- Accesibilitate: `aria-valuetext` pe glisoarele cu valoare afișată (cititorul de ecran spune „440.00 Hz”, nu „0.55”); 22 de canvasuri de vizualizare decorative ascunse cititoarelor de ecran. Test nou: `tests/a11y-valuetext.test.mjs`.
+
 ## 5.3.5 — 2026-12-13
 
 - `fff-info`: suma SHA-256 din descriptorul de transparență recalculată (rămăsese în urmă după relicențiere)
