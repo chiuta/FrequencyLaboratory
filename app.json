@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "frequencylaboratory",
+  "slug": "FrequencyLaboratory",
   "name": "Frequency Laboratory — Complete Audio Generator",
   "version": "5.3.5",
   "updated": "2026-12-13",
@@ -28,8 +28,8 @@
     "frequencylaboratory.theme",
     "frequencylaboratory.wn_seen"
   ],
-  "sizeBytes": 2915844,
-  "sha256": "21f47352eebb6ddffbab8068c323258e1e121aa22c742547ba2c89e9c107cf29",
+  "sizeBytes": 2916468,
+  "sha256": "51701826d62e6f1514307ae2d5b176edb71354e4cd0e53768bc9bf6ddb1c8b78",
   "csp": {
     "present": true,
     "directives": {
@@ -108,9 +108,9 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 27,
+      "perf": 25,
       "a11y": 100,
-      "bp": 82,
+      "bp": 100,
       "seo": 100
     },
     "date": "2026-12-18",
