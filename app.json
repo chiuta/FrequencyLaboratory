@@ -28,8 +28,8 @@
     "frequencylaboratory.theme",
     "frequencylaboratory.wn_seen"
   ],
-  "sizeBytes": 2916468,
-  "sha256": "51701826d62e6f1514307ae2d5b176edb71354e4cd0e53768bc9bf6ddb1c8b78",
+  "sizeBytes": 2918906,
+  "sha256": "8959d31f658c8895edf898fb56685b887e984938b5e9e57831c5a989eedd4d62",
   "csp": {
     "present": true,
     "directives": {
@@ -42,7 +42,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' blob: sha256×16",
+      "script-src": "'self' blob: sha256×17",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
