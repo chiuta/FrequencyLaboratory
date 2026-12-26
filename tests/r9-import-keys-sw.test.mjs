@@ -79,7 +79,7 @@ const b = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || un
   const reg = await p.evaluate(async () => { const r = await navigator.serviceWorker.ready; for (let i = 0; i < 50 && r.active && r.active.state !== 'activated'; i++) await new Promise((x) => setTimeout(x, 100)); return {scope: r.scope, state: r.active && r.active.state}; });
   t('service worker activ', reg.state === 'activated', reg);
   const keys = await p.evaluate(async () => (await caches.keys()));
-  t('cache fff-frequencylaboratory-<versiune>', keys.some((k) => /^fff-frequencylaboratory-\d+\.\d+\.\d+$/.test(k)), keys);
+  t('cache fff-frequencylaboratory-<versiune>', keys.some((k) => /^fff-frequencylaboratory-\d+\.\d+\.\d+(\.u[0-9a-f]+)?$/.test(k)), keys);
   const man = await p.evaluate(async () => { const r = await fetch('manifest.webmanifest'); return r.ok ? (await r.json()).name : null; });
   t('manifest real', man === 'Frequency Laboratory', man);
   await ctx.setOffline(true);
