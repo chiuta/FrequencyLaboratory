@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH.
 
+## 5.4.1 — 2026-12-27
+
+- «Șterge datele aplicației» golește acum și istoricul (instantaneele locale): la ștergerea cu reîncărcare, datele șterse rămâneau în „mașina timpului” (fff-kit 1.8.4). Dacă ai șters datele înainte de această versiune, apasă butonul încă o dată.
+
 ## 5.4.0 — 2026-12-26
 
 - Teste: numele cache-ului service workerului acceptă sufixul `.u<hash>` (cheia de cache e legată de hash-ul paginii, deci orice republicare e detectată).

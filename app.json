@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "frequencylaboratory",
   "name": "Frequency Laboratory — Complete Audio Generator",
-  "version": "5.4.0",
-  "updated": "2026-12-26",
+  "version": "5.4.1",
+  "updated": "2026-12-27",
   "description": "Generator audio complet în browser: oscilatoare, binaural, filtre, efecte, pian, analizoare și teste auditive. Rulează offline, fără cont.",
   "egress": [],
   "permissions": [
@@ -28,8 +28,8 @@
     "frequencylaboratory.theme",
     "frequencylaboratory.wn_seen"
   ],
-  "sizeBytes": 2926734,
-  "sha256": "8557528aee569aa33756ec99cbf065265dee899c9d655d8ec114e65f8bb84ba1",
+  "sizeBytes": 2927493,
+  "sha256": "a308686b24bba35800c06f6ced43410583a9f11b904f4f8ab827057771abaf68",
   "csp": {
     "present": true,
     "directives": {
@@ -86,7 +86,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.3",
+    "version": "1.8.4",
     "modules": [
       "core",
       "store",
